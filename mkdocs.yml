@@ -1,0 +1,103 @@
+# 基础信息
+site_name:  Dandelin01's Notebook
+site_url:  https://Dandelin01.github.io/notebook/
+site_description: 个人知识库 - 记录所想，分享所得
+repo_url: https://github.com/Dandelin01/notebook
+repo_name:  Dandelin01/notebook
+
+# 主题配置
+theme:
+  name:  material
+  custom_dir: overrides
+  language: zh
+  icon:
+    logo: material/book
+  favicon: images/favicon.png
+  palette:
+    - media: "(prefers-color-scheme)"
+      toggle:
+        icon: material/link
+        name: 切换到浅色模式
+    - media: "(prefers-color-scheme:  light)"
+      scheme: default
+      primary: blue grey
+      accent: blue grey
+      toggle:
+        icon:  material/toggle-switch
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      accent: cyan
+      toggle:
+        icon:  material/toggle-switch-off-outline
+        name: 切换到系统设置
+  font:  false
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - navigation.tabs
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+# 导航菜单
+nav:
+  - Home: 
+    - 首页: index.md
+    - 友链: Friends.md
+    - 收藏夹: Information/信息汇总.md
+  
+  - Computer Science:
+    - cs/index.md
+  
+  - ISEE:
+    - isee/index.md
+  
+  - AI Paper I Read:
+    - AIpaper/index.md
+  
+  - Research: 
+    - Research/index.md
+  
+  - Writing:
+    - Writings/index.md
+  
+  - Others:
+    - Others/index.md
+
+# 插件配置
+plugins:
+  - search
+  - statistics
+
+# Markdown 扩展
+markdown_extensions:
+  - attr_list
+  - md_in_html
+  - nl2br
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.emoji: 
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.tasklist:
+      custom_checkbox:  true
+
+# 额外资源
+extra_css:
+  - stylesheets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link:  https://github.com/Dandelin01
+    - icon: fontawesome/regular/envelope
+      link: mailto:your.email@example.com
+
+copyright: Copyright &copy; 2025 Dandelin01. All Rights Reserved.

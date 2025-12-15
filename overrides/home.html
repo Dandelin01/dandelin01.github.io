@@ -1,0 +1,88 @@
+{#-
+  This file was automatically generated - do not edit
+-#}
+{% extends "base.html" %}
+{% block tabs %}
+  {{ super() }}
+  <style>
+    .md-header{position:initial}
+    .md-main{padding:0;background:transparent}
+    .md-main__inner{margin:0;padding:0;min-height:0}
+    .md-content{display:none} /* 修复1：删除了 . 和 md-content 之间的空格 */
+    @media screen and (min-width:60em){.md-sidebar--secondary{display:none}}
+    @media screen and (min-width:76.25em){.md-sidebar--primary{display:none}}
+    .home-hero{position:relative;min-height:100vh;display: flex;align-items:center;justify-content:center;padding: 6rem 0;overflow:hidden;text-align:center;width:100vw;margin-left:calc(50% - 50vw)}
+    .home-hero::before{content:"";position:absolute;top:0;left:0;width:100%;height:100%;background:url('wallpaper.png') center/cover no-repeat;opacity:.4;filter:brightness(.9)}
+    [data-md-color-scheme="default"] .home-hero::before{background:url('daily.jpg') center/cover no-repeat} /* 修复2：删除了 :: 和 before 之间的空格，修复了 daily. jpg 文件名空格 */
+    .home-hero__content{position:relative;z-index:1;display:flex;flex-direction:column;gap:.75rem;align-items:center;justify-content:center} /* 修复3：删除了 . 和 75rem 之间的空格 */
+    .home-title{margin:0;font-size:2.4rem;font-weight:700}
+    .home-subtitle{margin:0;font-size:1.2rem;color:var(--md-default-fg-color--light);font-weight:400}
+    .home-list{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:.3rem;color:var(--md-default-fg-color);font-weight:500}
+    .button-container{width:100%;max-width:900px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem} /* 修复4：删除了 . 和 button-container 之间的空格 */
+    @media screen and (max-width:600px){.button-container{grid-template-columns:1fr}}
+    .home-button{display:grid;grid-template-columns:20% 80%;align-items:center;justify-items:center;transition:all 0.3s ease}
+    .home-button:hover{transform:translateY(-2px)}
+    .home-stats{width:100%;max-width:900px;margin-top:2rem}
+    .home-stats ul{margin:0;padding:0;list-style:none}
+  </style>
+  <section class="mdx-container">
+    <div class="md-grid md-typeset">
+      <div class="home-hero">
+        <div class="home-hero__content">
+          <h1 class="home-title">Dandelin01's Notebook</h1>
+          <p class="home-subtitle">I'am a Junior @ zju isee </p>
+          <ul class="home-list">
+            <li>🎓 Computer Science Enthusiasts</li>
+            <li>📚 Continuous Learning and Reflection</li>
+            <li>🔬 Research Explorers</li>
+            <li> 🌱 reach me: dandelinzhang@zju.edu.cn</li>
+          </ul>
+          <div class="button-container">
+            <a href="{{ 'cs/index.html' | url }}" title="计算机科学" class="md-button md-button--primary home-button">
+              <span class="twemoji" aria-hidden="true">{% include ".icons/material/laptop.svg" %}</span> <span>Computer Science</span>
+            </a>
+            <a href="{{ 'isee/index.html' | url }}" title="ISEE课程" class="md-button home-button">
+              <span class="twemoji" aria-hidden="true">{% include ".icons/material/school.svg" %}</span>
+              <span>ISEE</span>
+            </a>
+            <a href="{{ 'paper/index.html' | url }}" title="论文阅读" class="md-button home-button">
+              <span class="twemoji" aria-hidden="true">{% include ".icons/material/file-document.svg" %}</span>
+              <span>Paper I Read</span>
+            </a>
+            <a href="{{ 'Research/index.html' | url }}" title="研究项目" class="md-button home-button">
+              <span class="twemoji" aria-hidden="true">{% include ".icons/material/flask-outline.svg" %}</span>
+              <span>Research</span>
+            </a>
+            <a href="{{ 'Writings/index.html' | url }}" title="随笔写作" class="md-button home-button">
+              <span class="twemoji" aria-hidden="true">{% include ".icons/material/pencil.svg" %}</span>
+              <span>Writing</span>
+            </a>
+            <a href="{{ 'Others/index.html' | url }}" title="其他内容" class="md-button home-button">
+              <span class="twemoji" aria-hidden="true">{% include ".icons/material/dots-horizontal.svg" %}</span>
+              <span>Others</span>
+            </a>
+          </div>
+          <div class="home-stats">
+            <div class="admonition stastic">
+              <p class="admonition-title">📊 站点统计</p>
+              <ul>
+                <li style="display:flex;gap:.4rem;align-items:center;">
+                  <span class="twemoji" aria-hidden="true">{% include ".icons/material/file-document.svg" %}</span>
+                  <span>{{ config.plugins['statistics'].pages }} 篇笔记</span>
+                </li>
+                <li style="display:flex;gap:.4rem;align-items:center;">
+                  <span class="twemoji" aria-hidden="true">{% include ".icons/material/circle-edit-outline.svg" %}</span>
+                  <span>{{ config.plugins['statistics'].words }} 字</span>
+                </li>
+                <li style="display:flex;gap:.4rem;align-items:center;">
+                  <span class="twemoji" aria-hidden="true">{% include ".icons/fontawesome/solid/code.svg" %}</span> <span>{{ config.plugins['statistics'].codes }} 行代码</span> </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+{% endblock %}
+{% block content %}{% endblock %}
+{% block footer %}{% endblock %}
